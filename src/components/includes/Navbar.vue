@@ -128,10 +128,15 @@
           <i class="fas fa-expand-arrows-alt"></i>
         </a>
       </li>
-      <li class="nav-item">
+      <!-- <li class="nav-item">
         <a class="nav-link" data-widget="control-sidebar" data-slide="true" href="#" role="button">
           <i class="fas fa-th-large"></i>
         </a>
+      </li> -->
+      <li class="nav-item">
+         <RouterLink :to="{name: 'SignIn'}" class="nav-link" role="button">
+          <i class="fas fa-sign-out-alt"></i>
+         </RouterLink>
       </li>
     </ul>
   </nav>

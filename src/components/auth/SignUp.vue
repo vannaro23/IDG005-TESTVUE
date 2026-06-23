@@ -7,7 +7,7 @@
       <a href="../../index2.html" class="h1"><b>Admin</b>LTE</a>
     </div>
     <div class="card-body">
-      <p class="login-box-msg">Create a new account</p>
+      <p class="login-box-msg" style="font-weight: bold;">Create a new account</p>
 
       <form action="../../index3.html" method="post">
         <div class="input-group mb-3">
@@ -63,7 +63,7 @@
       <!-- /.social-auth-links -->
 
       <p class="mb-0">
-        <a href="register.html" class="text-center">Already has an account (Sign in)</a>
+        <RouterLink :to="{name: 'SignIn'}" class="text-center">Already has an account (Sign in)</RouterLink>
       </p>
     </div>
     <!-- /.card-body -->
