@@ -9,6 +9,7 @@ import ControlSidebar from '@/components/includes/ControlSidebar.vue';
 import Footer from '@/components/includes/Footer.vue';
 
 import { createRouter, createWebHistory } from 'vue-router';
+import ResetPassword from './components/auth/ResetPassword.vue';
 
 const routes = [
     {
@@ -20,6 +21,12 @@ const routes = [
         path: '/signup',
         name: 'SignUp',
         component: SignUp
+    },
+
+    {
+        path: '/resetpassword',
+        name: 'ResetPassword',
+        component: ResetPassword
     },
     
     {

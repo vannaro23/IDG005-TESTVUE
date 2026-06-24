@@ -54,7 +54,7 @@
       <!-- /.social-auth-links -->
 
       <p class="mb-1">
-        <a href="forgot-password.html">Forget password? Reset password</a>
+        <RouterLink :to="{name: 'ResetPassword'}">Forget password? Reset password</RouterLink>
       </p>
       <p class="mb-0">
         <RouterLink :to="{name: 'SignUp'}" class="text-center">Register a new membership</RouterLink>
